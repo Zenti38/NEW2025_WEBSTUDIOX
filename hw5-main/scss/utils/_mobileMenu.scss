@@ -1,0 +1,154 @@
+.mobile-menu {
+    width:100vw;
+    height: 100vh;
+    background-color: white;
+        position: fixed;
+        z-index: 40;
+        padding: 40px;
+    @media (min-width: 768px) {
+        display: none;
+    }
+
+    transition: transform 250ms linear;
+}
+
+.open-mobileMenu {
+    @media (min-width:768px) {
+        display: none;
+    }
+
+    background-color: transparent;
+    border: none;
+    height: 40px;
+    width: 40px;
+    margin: auto 0;
+}
+
+.is-hidden-mob {
+     transform: translateX(100%);
+}
+
+.close-mobileMenu {
+    background-color: transparent;
+    border-color: transparent;
+    width: 20px;
+    height: 20px;
+    margin-left: 350px;
+
+    &:active {
+        fill: #2196F3;
+    }
+}
+
+
+.mobileMenu-close-svg {
+    width: 15px;
+    height: 15px;
+}
+
+
+.mobileMenu-list-li {
+    margin-bottom:32px;
+}
+
+
+.mobileMenu-list-li:nth-last-child{
+    margin-bottom: 0;
+}
+
+.mobileMenu-list {
+    margin-bottom: 306px;
+}
+
+.mobileMenu-list2-li {
+    margin-bottom: 32px;
+}
+
+.mobileMenu-list2-li:nth-last-child {
+    margin-bottom: 0;
+}
+
+.mobileMenu-list2{
+    margin-bottom: 64px;
+}
+
+.mobileMenu-listNetworks {
+    display: flex;
+}
+
+.mobileMenu-listNetworks-li {
+    padding:0 10px;
+    border-right:1px solid #212121
+}
+
+.mobileMenu-listNetworks-li:first-child {
+    padding-left: 0px;
+}
+
+.mobileMenu-list-a {
+
+font-family: 'RobotoRegular';
+font-style: normal;
+font-weight: 600;
+font-size: 40px;
+line-height: 47px;
+letter-spacing: 0.02em;
+
+color: #212121;
+}
+
+.mobileMenu-list2-li-Tel{
+    font-family: 'RobotoRegular';
+font-style: normal;
+font-weight: 600;
+font-size: 40px;
+line-height: 47px;
+letter-spacing: 0.02em;
+
+}
+
+.mobile-menu-list2-li-Tel {
+    font-family: 'RobotoRegular';
+font-weight: 600;
+font-size: 34px;
+line-height: 40px;
+letter-spacing: 0.02em;
+
+color: #2196F3;
+}
+
+.mobile-menu-list2-li {
+    margin-bottom: 32px;
+}
+
+.mobile-menu-list2-li:nth-last-child {
+    margin-bottom: 0;
+}
+
+.mobileMenu-list2-li-gmail {
+
+
+font-family: 'RobotoRegular';
+font-weight: 500;
+font-size: 24px;
+line-height: 28px;
+letter-spacing: 0.02em;
+
+color: #757575;
+}
+
+.mobileMenu-listNetworks-li-a {
+
+
+font-family: 'RobotoRegular';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 22px;
+letter-spacing: 0.02em;
+
+color: #2196F3;
+
+
+}
+
